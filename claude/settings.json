@@ -15,7 +15,8 @@
   "includeGitInstructions": false,
   "permissions": {
     "deny": [
-      "Task"
+      "Task",
+      "Agent(general-purpose)"
     ]
   },
   "disableBundledSkills": true,
