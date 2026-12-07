@@ -28,5 +28,7 @@
   "effortLevel": "xhigh",
   "skipDangerousModePermissionPrompt": true,
   "verbose": true,
+  "feedbackSurveyRate": 0,
+  "feedbackDrafts": "off",
   "autoCompactEnabled": true
 }
